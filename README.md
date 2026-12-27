@@ -28,12 +28,13 @@ I photograph and film figures: Figma, Freeing B-Style, Metal Build, and whatever
 
 ---
 
-### Currently Working On
+### My Projects
 
-- New figure unboxing series
-- Automating my home IoT setup with n8n
-- Writing guides on workflow automation
-- Exploring mesh networking possibilities
+- [Mechenable](https://mechenable.com): Metal Build manuals in one searchable place, with the parts that fit
+- [Dollenable](https://dollenable.com): track and build a 1/6 scale collection
+- [Undefined Collectibles](https://mydollinventory.com): my collector's notebook, with figures and hobby guides
+- [SekiList](https://sekilist.com): an index of 1/1 scale doll companies
+- [n8n templates](https://github.com/MisterFunable/n8n-templates): workflows for Instagram, YouTube and X, some also on [n8n.io](https://n8n.io/creators/misterfunable/)
 
 ---
 
@@ -56,10 +57,13 @@ I photograph and film figures: Figma, Freeing B-Style, Metal Build, and whatever
   <a href="https://linktr.ee/misterfunable">
     <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/>
   </a>
-  <a href="https://youtube.com/@misterfunable">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  <a href="https://www.youtube.com/@Mechenable">
+    <img src="https://img.shields.io/badge/Mechenable-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Mechenable on YouTube"/>
   </a>
-  <a href="https://instagram.com/mister.funable">
+  <a href="https://www.youtube.com/@Posenable">
+    <img src="https://img.shields.io/badge/Posenable-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Posenable on YouTube"/>
+  </a>
+  <a href="https://instagram.com/misterfunable">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://medium.com/@funable">
